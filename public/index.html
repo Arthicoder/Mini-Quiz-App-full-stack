@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Quiz App</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-container">
+      <div class="logo">Mini Quiz App</div>
+      <ul class="nav-links">
+        <li><a href="#theory">About</a></li>
+        <li><a href="#quizSetup">Start Quiz</a></li>
+        <li><a href="#footer">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero fade-in" id="theory">
+    <div class="container hero-container">
+      <h1>Sharpen Your Knowledge!</h1>
+      <p>Welcome to the Mini Quiz App. Here you can learn and test your knowledge on any topic. Each quiz provides explanations so you can understand your mistakes and improve.</p>
+      <div class="theory-points">
+        <div class="point-card fade-in">
+          <h3>Interactive Quizzes</h3>
+          <p>Answer questions and get instant feedback with explanations.</p>
+        </div>
+        <div class="point-card fade-in">
+          <h3>Custom Topics</h3>
+          <p>Type your preferred topic and generate tailored questions.</p>
+        </div>
+        <div class="point-card fade-in">
+          <h3>Track Progress</h3>
+          <p>See how you improve over time with your scores and answers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quiz-setup container fade-in" id="quizSetup">
+    <h2>Start a Quiz</h2>
+    <p>Type a topic below to generate a quiz with explanations.</p>
+    <div class="form-group">
+      <input type="text" id="topic" placeholder="Topic (e.g., Science, History)">
+    </div>
+    <button id="startQuiz" class="btn primary-btn">Start Quiz</button>
+    <div class="progress-container" id="progressContainer" style="display:none;">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+  </section>
+
+  <section class="quiz container fade-in" id="quizContainer"></section>
+  <div class="container fade-in">
+    <button id="submitQuiz" class="btn submit-btn">Submit Quiz</button>
+    <div id="result" class="result"></div>
+  </div>
+
+  <footer class="footer" id="footer">
+    <div class="container">
+      <p>&copy; 2025 Mini Quiz App. Built with ❤️ • Groq API + Node.js</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
